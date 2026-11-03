@@ -87,25 +87,6 @@
   }, { rootMargin: "-45% 0px -50% 0px" });
   sections.forEach((s) => spy.observe(s));
 
-  /* ---------- Typewriter ---------- */
-  const words = ["future", "highway", "planet", "fleet", "city", "journey"];
-  const tw = $("#typeword");
-  let wi = 0, ci = words[0].length, deleting = true;
-  function type() {
-    const w = words[wi];
-    tw.textContent = w.slice(0, ci);
-    if (deleting) {
-      ci--;
-      if (ci < 0) { deleting = false; wi = (wi + 1) % words.length; ci = 0; }
-      setTimeout(type, 60);
-    } else {
-      ci++;
-      if (ci > words[wi].length) { deleting = true; ci = words[wi].length; setTimeout(type, 2200); return; }
-      setTimeout(type, 110);
-    }
-  }
-  if (!reduceMotion) setTimeout(type, 2500);
-
   /* ---------- Reveal on scroll ---------- */
   const revealer = new IntersectionObserver((entries) => {
     entries.forEach((en) => {
@@ -120,23 +101,6 @@
     el.style.transitionDelay = Math.min(sibs.indexOf(el) * 90, 450) + "ms";
     revealer.observe(el);
   });
-
-  /* ---------- Counters ---------- */
-  const counterObs = new IntersectionObserver((entries) => {
-    entries.forEach((en) => {
-      if (!en.isIntersecting) return;
-      const el = en.target, end = parseFloat(el.dataset.count), dec = +(el.dataset.decimals || 0), suf = el.dataset.suffix || "";
-      const t0 = performance.now(), dur = 1800;
-      const step = (t) => {
-        const p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 4);
-        el.textContent = (end * e).toFixed(dec) + suf;
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-      counterObs.unobserve(el);
-    });
-  }, { threshold: 0.6 });
-  $$("[data-count]").forEach((el) => counterObs.observe(el));
 
   /* ---------- Tilt + spotlight cards ---------- */
   $$(".tilt").forEach((card) => {
@@ -153,24 +117,19 @@
   /* ---------- Product tabs ---------- */
   const products = {
     ac: {
-      tag: "Home · Workplace · Destination", title: "Spacetime Nova AC", screen: "22 kW", h: 280, y: 40,
-      desc: "Elegant wall or pedestal-mount AC chargers with smart scheduling, RFID & app authentication and dynamic load management — perfect for homes, offices and hospitality.",
-      specs: [["Power", "7.4 – 22 kW"], ["Connector", "Type 2"], ["Connectivity", "Wi-Fi · 4G · Ethernet"], ["Protocol", "OCPP 1.6J / 2.0.1"]],
+      tag: "Homes · Workplaces · Destinations", title: "AC Charging", screen: "AC", h: 280, y: 40,
+      desc: "Wall and pedestal-mount AC charging designed for everyday electric mobility — with smart scheduling, user authentication and load management for homes, offices, hospitality and residential communities.",
+      specs: [["Typical use", "Overnight & long-dwell"], ["Mounting", "Wall or pedestal"], ["Smart features", "Scheduling · Access control"], ["Connectivity", "Networked & app-ready"]],
     },
     dc: {
-      tag: "Retail · Fleet · Commercial", title: "Spacetime Pulse DC", screen: "120 kW", h: 300, y: 25,
-      desc: "Compact DC fast chargers built on our in-house power modules — high efficiency, dual-outlet sharing and remote diagnostics for busy commercial sites and fleet depots.",
-      specs: [["Power", "30 – 120 kW"], ["Connectors", "CCS2 · CHAdeMO · GB/T"], ["Efficiency", "> 95%"], ["Outlets", "Dual simultaneous"]],
+      tag: "Commercial · Fleets · Public", title: "DC Fast Charging", screen: "DC", h: 310, y: 20,
+      desc: "DC fast charging for locations where time matters — commercial sites, fleet depots and public charging points — built around efficient power electronics and remote monitoring.",
+      specs: [["Typical use", "Fast top-ups & fleets"], ["Connectors", "Standard EV connectors"], ["Core technology", "Power electronics"], ["Management", "Remote monitoring"]],
     },
-    hpc: {
-      tag: "Highway · Hubs · Heavy EV", title: "Spacetime Quantum HPC", screen: "360 kW", h: 320, y: 10,
-      desc: "Ultra-fast, modular power cabinets with dynamic power allocation across dispensers — engineered for highway corridors, e-bus depots and heavy commercial vehicles.",
-      specs: [["Power", "up to 360 kW"], ["Architecture", "Split cabinet + dispensers"], ["Cooling", "Liquid-cooled cables"], ["Scalable", "Modular power blocks"]],
-    },
-    bess: {
-      tag: "Solar · Storage · Microgrid", title: "Spacetime Horizon BESS", screen: "500 kWh", h: 240, y: 80,
-      desc: "Battery energy storage paired with solar PV and our energy management system — shave peak demand, enable charging on weak grids and maximise renewable self-consumption.",
-      specs: [["Capacity", "100 – 1000+ kWh"], ["Chemistry", "LFP"], ["Functions", "Peak shaving · Backup"], ["Integration", "Solar PV + EV + Grid"]],
+    solutions: {
+      tag: "End-to-end · Integrated", title: "Charging Solutions", screen: "⚡", h: 250, y: 70,
+      desc: "Complete charging solutions that go beyond the charger: site assessment, system design, installation and commissioning, ongoing support — and readiness to integrate solar and energy storage.",
+      specs: [["Planning", "Site & load assessment"], ["Delivery", "Installation & commissioning"], ["Support", "Maintenance & technical help"], ["Future-ready", "Solar & storage integration"]],
     },
   };
   const tabs = $$(".tab"), indicator = $(".tab-indicator"), info = $(".product-info");
@@ -196,9 +155,9 @@
   document.fonts?.ready.then(placeIndicator);
   placeIndicator();
 
-  /* ---------- Live-ish numbers ---------- */
+  /* ---------- Simulated concept values (illustrative only) ---------- */
   const live = {
-    kw: [120, 180, 0], solar: [48, 72, 0], sessions: [110, 160, 0], mwh: [4.6, 5.4, 2], share: [50, 66, 0], co2: [2.9, 3.6, 1],
+    ev: [30, 55, 0], solar: [24, 44, 0], soc: [55, 80, 0], grid: [4, 16, 0],
   };
   setInterval(() => {
     $$("[data-live]").forEach((el) => {

@@ -1,14 +1,14 @@
-# Spacetime — EV Charging & Clean Energy
+# SPACETIME Energy Futures
 
-A static, animated marketing website for **Spacetime**, a company that designs, manufactures and operates EV charging equipment, renewable energy systems (solar + battery storage), installation & O&M services, and smart charging software.
+A static, animated website for **SPACETIME Energy Futures** — a future-focused energy technology company working across four verticals: Electric Mobility (initial commercial focus), Clean Energy, Energy Storage and Power Technologies.
 
 ## Structure
 
 ```
 index.html            # single-page site
 css/style.css         # styling, animations, responsive layout
-js/main.js            # starfield, typewriter, reveals, counters, product tabs, live chart, form
-assets/img/*.svg      # original vector illustrations (logo, hero, renewables)
+js/main.js            # starfield, reveals, EV solution tabs, simulated concept chart, form
+assets/img/*.svg      # original vector illustrations (logo, energy ecosystem, EV charging, renewables)
 .github/workflows/    # GitHub Pages deployment
 ```
 
@@ -33,5 +33,5 @@ python3 -m http.server 8080   # then visit http://localhost:8080
 ## Customise
 
 - Contact email / phone: search for `hello@spacetime.energy` and `+91 00000 00000` in `index.html` and `js/main.js`.
-- Product details: the `products` object in `js/main.js`.
+- Electric mobility solution details: the `products` object in `js/main.js`.
 - Brand colours: CSS variables at the top of `css/style.css`.
