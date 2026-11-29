@@ -78,10 +78,12 @@
     links.classList.remove("open"); burger.classList.remove("open"); burger.setAttribute("aria-expanded", false);
   }));
   const sections = $$("main section[id]");
+  const spyParent = { intelligence: "energy", approach: "roadmap" };
   const spy = new IntersectionObserver((entries) => {
     entries.forEach((en) => {
       if (en.isIntersecting) {
-        $$(".nav-links a").forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id));
+        const targetId = spyParent[en.target.id] || en.target.id;
+        $$(".nav-links a").forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + targetId));
       }
     });
   }, { rootMargin: "-45% 0px -50% 0px" });
@@ -225,7 +227,7 @@
     if (!ok) { note.style.color = "#ff5f7e"; note.textContent = "Please fill in your name, a valid email and your interest."; return; }
     const d = Object.fromEntries(new FormData(form));
     const body = `Name: ${d.name}\nEmail: ${d.email}\nInterest: ${d.interest}\n\n${d.message || ""}`;
-    window.location.href = `mailto:hello@spacetime.energy?subject=${encodeURIComponent("Enquiry: " + d.interest)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:spacetime.aitech@gmail.com?subject=${encodeURIComponent("Enquiry: " + d.interest)}&body=${encodeURIComponent(body)}`;
     note.style.color = ""; note.textContent = "Thanks! Your email client is opening — we'll be in touch soon ⚡";
     form.reset();
   });
