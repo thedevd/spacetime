@@ -18,7 +18,7 @@ No build step or dependencies — just open `index.html`, or run a local server:
 python3 -m http.server 8080   # then visit http://localhost:8080
 ```
 
-## Deploy to GitHub Pages
+## Deploy to GitHu   b Pages
 
 1. Create a GitHub repository and push this folder to the `main` branch:
    ```bash

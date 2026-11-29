@@ -293,7 +293,7 @@ h1, h2, h3, h4, h5 { font-family: var(--font-head); line-height: 1.1; letter-spa
 .phase p { color: var(--muted); font-size: .95rem; }
 
 /* Contact */
-.contact-card { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding: 3.4rem; border-radius: 32px; position: relative; overflow: hidden; background: linear-gradient(140deg, rgba(0, 245, 212, .08), rgba(58, 134, 255, .07) 45%, rgba(155, 93, 229, .10)); border: 1px solid var(--border); }
+.contact-card { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 2.5rem 3rem; padding: 3.4rem; border-radius: 32px; position: relative; overflow: hidden; background: linear-gradient(140deg, rgba(0, 245, 212, .08), rgba(58, 134, 255, .07) 45%, rgba(155, 93, 229, .10)); border: 1px solid var(--border); }
 .contact-card::before { content: ""; position: absolute; width: 500px; height: 500px; right: -200px; top: -200px; border-radius: 50%; background: radial-gradient(circle, rgba(0, 245, 212, .18), transparent 65%); pointer-events: none; }
 .contact-text p { color: var(--muted); margin-bottom: 1.6rem; }
 .split-text .eyebrow, .contact-text .eyebrow, .approach-head .eyebrow { color: var(--c1); font-size: .78rem; margin-bottom: 1.1rem; }
@@ -301,7 +301,32 @@ h1, h2, h3, h4, h5 { font-family: var(--font-head); line-height: 1.1; letter-spa
 .contact-points li { display: flex; align-items: flex-start; gap: .7rem; color: var(--text); font-size: .96rem; line-height: 1.5; }
 .contact-points svg { width: 18px; height: 18px; color: var(--c1); flex-shrink: 0; margin-top: 3px; }
 .contact-points a:hover { color: var(--c1); }
-.contact-form { display: grid; gap: 1.1rem; position: relative; }
+
+/* Creative Dark-Mode Map Card */
+.map-card {
+  grid-column: 1 / -1;
+  border-radius: 20px; border: 1px solid var(--border); overflow: hidden;
+  background: rgba(5, 7, 17, .82); transition: border-color .3s, box-shadow .3s;
+}
+.map-card:hover { border-color: rgba(0, 245, 212, .38); box-shadow: 0 20px 45px -24px rgba(0, 245, 212, .35); }
+.map-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: .75rem; flex-wrap: wrap;
+  padding: .65rem .95rem; border-bottom: 1px solid var(--border); background: rgba(11, 17, 38, .85);
+}
+.map-coords { display: inline-flex; align-items: center; gap: .5rem; font-size: .78rem; font-family: var(--font-head); color: var(--muted); letter-spacing: .04em; }
+.map-actions { display: flex; align-items: center; gap: .5rem; }
+.map-toggle, .map-ext {
+  font-family: var(--font-head); font-size: .74rem; font-weight: 600; padding: .28rem .7rem;
+  border-radius: 999px; border: 1px solid var(--border); color: var(--muted); background: rgba(255, 255, 255, .03);
+  cursor: pointer; transition: color .2s, border-color .2s, background .2s;
+}
+.map-toggle[aria-pressed="true"] { color: var(--c1); border-color: rgba(0, 245, 212, .35); background: rgba(0, 245, 212, .08); }
+.map-ext { color: var(--c1); border-color: rgba(0, 245, 212, .3); }
+.map-toggle:hover, .map-ext:hover { color: var(--text); border-color: var(--c1); }
+.map-frame { position: relative; height: 240px; background: #070b1a; }
+.map-frame iframe { width: 100%; height: 100%; border: 0; display: block; transition: filter .35s ease; }
+.map-card.is-dark .map-frame iframe { filter: invert(92%) hue-rotate(180deg) brightness(0.94) contrast(1.08) saturate(0.85); }
+.contact-form { display: grid; gap: 1.1rem; position: relative; align-self: start; }
 .field { position: relative; }
 .field input, .field textarea, .field select {
   width: 100%; padding: 1.35rem 1rem .55rem; border-radius: 14px; border: 1px solid var(--border);

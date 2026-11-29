@@ -214,6 +214,16 @@
   }, { threshold: 0.25 }).observe(dash);
   addEventListener("resize", () => chartStarted && drawChart());
 
+  /* ---------- Map dark-mode toggle ---------- */
+  const mapCard = $("#mapCard"), mapToggle = $("#mapThemeToggle");
+  if (mapCard && mapToggle) {
+    mapToggle.addEventListener("click", () => {
+      const dark = mapCard.classList.toggle("is-dark");
+      mapToggle.setAttribute("aria-pressed", dark);
+      mapToggle.textContent = dark ? "Dark map" : "Standard map";
+    });
+  }
+
   /* ---------- Contact form (static: opens mail client) ---------- */
   const form = $("#contactForm"), note = $("#formNote");
   form.addEventListener("submit", (e) => {
