@@ -1671,6 +1671,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
   border-radius: var(--radius-lg);
   padding: clamp(1.5rem, 3vw, 2.25rem);
   box-shadow: var(--shadow-sm);
+  scroll-margin-top: calc(var(--header-h) + 1.5rem);
 }
 
 .form-grid {
@@ -1704,13 +1705,14 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
   border-radius: var(--radius-sm);
   background: var(--bg-page);
   color: var(--text);
-  transition: border-color 0.2s ease, background-color 0.2s ease;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .form-control:focus {
   outline: none;
-  border-color: var(--brand);
+  border-color: var(--brand-mid);
   background: var(--bg-white);
+  box-shadow: 0 0 0 3px var(--ring-accent);
 }
 
 .form-control.is-invalid {
@@ -1898,6 +1900,65 @@ textarea.form-control {
   color: var(--footer-text);
 }
 
+/* Floating WhatsApp Enquiry Button (Bottom-Right Corner) */
+.whatsapp-fab {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 90;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 26px rgba(17, 55, 45, 0.24), 0 0 0 4px rgba(37, 211, 102, 0.22);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+.whatsapp-fab:hover {
+  background: #1FB858;
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 14px 32px rgba(17, 55, 45, 0.30), 0 0 0 6px rgba(37, 211, 102, 0.28);
+}
+
+.whatsapp-fab svg {
+  width: 28px;
+  height: 28px;
+}
+
+.whatsapp-fab-tooltip {
+  position: absolute;
+  right: calc(100% + 0.75rem);
+  top: 50%;
+  transform: translateY(-50%) translateX(6px);
+  background: var(--brand);
+  color: var(--btn-primary-text);
+  font-family: var(--font-head);
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 0.45rem 0.8rem;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+html[data-theme="dark"] .whatsapp-fab-tooltip {
+  background: #1B3757;
+  color: #F0F6FA;
+  border: 1px solid rgba(88, 199, 214, 0.3);
+}
+
+.whatsapp-fab:hover .whatsapp-fab-tooltip,
+.whatsapp-fab:focus-visible .whatsapp-fab-tooltip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
 .approach-svg-node rect {
   transition: fill 0.2s ease, stroke 0.2s ease;
 }
@@ -1962,7 +2023,7 @@ html[data-theme="dark"] .approach-svg-caption {
     transform: none;
     transition: none;
   }
-  .btn, .card, .card-icon, .card--numbered .card-num, .horizon-card, .solution-card, .process-step, .step-badge, .lifecycle-btn, .lifecycle-btn-top span:first-child, .contact-info-item, .contact-info-icon, .footer-links a, .footer-contact a, .data-table tbody tr, .data-table tbody th, .data-table tbody td, .theme-toggle, .text-link {
+  .btn, .card, .card-icon, .card--numbered .card-num, .horizon-card, .solution-card, .process-step, .step-badge, .lifecycle-btn, .lifecycle-btn-top span:first-child, .contact-info-item, .contact-info-icon, .footer-links a, .footer-contact a, .data-table tbody tr, .data-table tbody th, .data-table tbody td, .theme-toggle, .whatsapp-fab, .whatsapp-fab-tooltip, .text-link {
     transition: none;
   }
   .card--interactive:hover,
@@ -1975,7 +2036,8 @@ html[data-theme="dark"] .approach-svg-caption {
   .lifecycle-btn:hover .lifecycle-btn-top span:first-child,
   .lifecycle-btn.is-active .lifecycle-btn-top span:first-child,
   .contact-info-item:hover,
-  .contact-info-item:hover .contact-info-icon {
+  .contact-info-item:hover .contact-info-icon,
+  .whatsapp-fab:hover {
     transform: none;
   }
 }
@@ -2064,5 +2126,18 @@ html[data-theme="dark"] .approach-svg-caption {
   }
   .btn-group .btn {
     width: 100%;
+  }
+  .whatsapp-fab {
+    right: 1rem;
+    bottom: 1rem;
+    width: 52px;
+    height: 52px;
+  }
+  .whatsapp-fab svg {
+    width: 25px;
+    height: 25px;
+  }
+  .whatsapp-fab-tooltip {
+    display: none;
   }
 }

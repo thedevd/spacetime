@@ -305,4 +305,38 @@
       window.open(whatsappUrl, "_blank", "noopener,noreferrer");
     });
   }
+
+  /* ---------- Floating WhatsApp Launcher -> Focus Name Field ---------- */
+  const focusEnquiryName = () => {
+    const formCard = qs("#enquiry-form");
+    const nameInput = qs("#contactName");
+    if (!formCard || !nameInput) return;
+
+    formCard.classList.add("is-visible");
+    formCard.scrollIntoView({
+      behavior: reduceMotion ? "auto" : "smooth",
+      block: "start"
+    });
+    nameInput.focus({ preventScroll: true });
+    window.setTimeout(() => {
+      nameInput.focus({ preventScroll: true });
+    }, 320);
+  };
+
+  if (window.location.hash === "#enquiry-form" || window.location.hash === "#enquiryForm") {
+    focusEnquiryName();
+  }
+
+  const whatsappFab = qs(".whatsapp-fab");
+  if (whatsappFab) {
+    whatsappFab.addEventListener("click", (e) => {
+      if (qs("#enquiry-form") && qs("#contactName")) {
+        e.preventDefault();
+        if (window.location.hash !== "#enquiry-form") {
+          history.replaceState(null, "", "#enquiry-form");
+        }
+        focusEnquiryName();
+      }
+    });
+  }
 })();
