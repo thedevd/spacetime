@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" fill="none" role="img" aria-labelledby="ac-flow-title ac-flow-desc">
+  <title id="ac-flow-title">How AC EV Charging Works</title>
+  <desc id="ac-flow-desc">Diagram showing alternating current flowing from the electrical grid through an AC charger into the electric vehicle onboard charger, which converts AC to DC for the vehicle battery.</desc>
+  <style>
+    .ac-dash { stroke-dasharray: 7 9; animation: acFlow 1.6s linear infinite; }
+    .ac-pulse { animation: acPulse 2.4s ease-in-out infinite; }
+    @keyframes acFlow { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    @keyframes acPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    @media (prefers-reduced-motion: reduce) {
+      .ac-dash, .ac-pulse { animation: none; }
+    }
+  </style>
+  <rect x="8" y="8" width="804" height="244" rx="20" fill="#FFFFFF" stroke="#E1E9E3" stroke-width="1.5"/>
+
+  <!-- Step 1: Electrical Grid -->
+  <g transform="translate(36 52)">
+    <rect width="150" height="156" rx="14" fill="#F6F8F5" stroke="#D3E0D7" stroke-width="1.5"/>
+    <rect x="49" y="24" width="52" height="52" rx="12" fill="#EAF3ED" stroke="#2B8064" stroke-width="1.5"/>
+    <path d="M75 34 L63 66 M75 34 L87 66 M62 47 H88 M66 57 H84" stroke="#17483B" stroke-width="2" stroke-linecap="round"/>
+    <text x="75" y="102" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="13" font-weight="700" fill="#17483B">Electrical Grid</text>
+    <text x="75" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#68766F">AC Distribution</text>
+    <text x="75" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#68766F">Site Supply</text>
+  </g>
+
+  <!-- Connector 1 -> 2 (AC) -->
+  <path d="M186 130 H252" stroke="#D3E0D7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M186 130 H252" stroke="#2B8064" stroke-width="2.5" stroke-linecap="round" class="ac-dash"/>
+  <text x="219" y="116" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="10.5" font-weight="700" fill="#2B8064">AC</text>
+
+  <!-- Step 2: AC Charger -->
+  <g transform="translate(252 44)">
+    <rect width="166" height="172" rx="16" fill="#EAF3ED" stroke="#2B8064" stroke-width="2"/>
+    <rect x="55" y="22" width="56" height="62" rx="10" fill="#FFFFFF" stroke="#17483B" stroke-width="1.8"/>
+    <text x="83" y="51" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="15" font-weight="800" fill="#17483B">AC</text>
+    <circle cx="83" cy="68" r="4" fill="#47B881" class="ac-pulse"/>
+    <text x="83" y="110" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="13" font-weight="700" fill="#17483B">AC EV Charger</text>
+    <text x="83" y="130" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#24332E">Protection, Metering</text>
+    <text x="83" y="146" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#24332E">&amp; Safety Control</text>
+  </g>
+
+  <!-- Connector 2 -> 3 (AC Cable) -->
+  <path d="M418 130 H484" stroke="#D3E0D7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M418 130 H484" stroke="#47B881" stroke-width="2.5" stroke-linecap="round" class="ac-dash"/>
+  <text x="451" y="116" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="10.5" font-weight="700" fill="#2B8064">AC</text>
+
+  <!-- Step 3: Electric Vehicle (Onboard Charger + Battery) -->
+  <g transform="translate(484 44)">
+    <rect width="298" height="172" rx="16" fill="#F6F8F5" stroke="#17483B" stroke-width="1.8"/>
+    <text x="149" y="28" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6" fill="#17483B">INSIDE ELECTRIC VEHICLE</text>
+
+    <!-- Onboard Charger -->
+    <rect x="20" y="48" width="114" height="96" rx="12" fill="#FFFFFF" stroke="#2B8064" stroke-width="1.5"/>
+    <text x="77" y="84" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="12" font-weight="700" fill="#17483B">Onboard</text>
+    <text x="77" y="100" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="12" font-weight="700" fill="#17483B">Charger</text>
+    <text x="77" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#68766F">AC → DC Conversion</text>
+
+    <!-- Internal DC arrow -->
+    <path d="M134 96 H172" stroke="#4DAEBC" stroke-width="2.5" stroke-linecap="round" class="ac-dash"/>
+    <text x="153" y="84" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="10" font-weight="700" fill="#4DAEBC">DC</text>
+
+    <!-- EV Battery -->
+    <rect x="172" y="48" width="106" height="96" rx="12" fill="#17483B"/>
+    <rect x="198" y="64" width="54" height="32" rx="6" fill="#2B8064" stroke="#47B881" stroke-width="1.5"/>
+    <rect x="205" y="71" width="28" height="18" rx="3" fill="#47B881" class="ac-pulse"/>
+    <text x="225" y="120" text-anchor="middle" font-family="Manrope, Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">EV Battery</text>
+  </g>
+</svg>

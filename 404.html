@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | SPACETIME</title>
+  <meta name="description" content="The requested page could not be found on SPACETIME." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#17483B" />
+  <link rel="icon" href="./assets/svg/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem("spacetime-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="SPACETIME home">
+        <img src="./assets/svg/logo.svg" data-dark-src="./assets/svg/logo-dark.svg" alt="" class="brand-logo" width="36" height="36" />
+        <span class="brand-wordmark">
+          <span class="brand-name">SPACE<span>TIME</span></span>
+          <span class="brand-sub">Energy Futures</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="./index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="./about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="./approach.html" class="nav-link">Our Approach</a></li>
+          <li class="nav-item nav-item--dropdown">
+            <button type="button" class="nav-dropdown-btn" aria-expanded="false" aria-controls="evDropdown">
+              EV Solutions
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="nav-dropdown" id="evDropdown">
+              <a href="./ev-charging.html" class="dropdown-link">
+                <strong>EV Charging Overview</strong>
+                <span>Compare AC, DC &amp; turnkey pathways</span>
+              </a>
+              <a href="./ac-charging.html" class="dropdown-link">
+                <strong>AC Charging</strong>
+                <span>Homes, societies &amp; workplaces</span>
+              </a>
+              <a href="./dc-charging.html" class="dropdown-link">
+                <strong>DC Fast Charging</strong>
+                <span>Public hubs, highways &amp; fleets</span>
+              </a>
+              <a href="./turnkey-solutions.html" class="dropdown-link">
+                <strong>End-to-End Solutions</strong>
+                <span>Assessment, design, installation &amp; support</span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="./future-energy.html" class="nav-link">Beyond EV Charging</a></li>
+          <li class="nav-item"><a href="./industries.html" class="nav-link">Industries</a></li>
+          <li class="nav-item"><a href="./contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="./contact.html" class="btn btn-primary btn-sm header-cta">Discuss Your Project</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.9"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+          <span id="themeToggleLabel">Dark</span>
+        </button>
+
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <ul class="mobile-nav-list">
+      <li><a href="./index.html" class="mobile-link">Home</a></li>
+      <li><a href="./about.html" class="mobile-link">About Us</a></li>
+      <li><a href="./approach.html" class="mobile-link">Our Approach</a></li>
+      <li>
+        <button type="button" class="mobile-sub-toggle" aria-expanded="false" aria-controls="mobileEvSub">
+          EV Solutions
+          <svg class="nav-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ul class="mobile-sublist" id="mobileEvSub">
+          <li><a href="./ev-charging.html">EV Charging Overview</a></li>
+          <li><a href="./ac-charging.html">AC Charging</a></li>
+          <li><a href="./dc-charging.html">DC Fast Charging</a></li>
+          <li><a href="./turnkey-solutions.html">End-to-End Solutions</a></li>
+        </ul>
+      </li>
+      <li><a href="./future-energy.html" class="mobile-link">Beyond EV Charging</a></li>
+      <li><a href="./industries.html" class="mobile-link">Industries</a></li>
+      <li><a href="./contact.html" class="mobile-link">Contact Us</a></li>
+    </ul>
+    <div class="mobile-cta-wrap">
+      <a href="./contact.html" class="btn btn-primary">Discuss Your Project</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container" style="max-width: 680px; text-align: center; padding-block: 4rem;">
+        <p class="eyebrow" style="justify-content: center;"><span class="eyebrow-dot" aria-hidden="true"></span> Error 404</p>
+        <h1 style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1rem;">This Page Could Not Be Found.</h1>
+        <p class="lead" style="margin-inline: auto; margin-bottom: 2rem;">The link may have changed during our website redesign, or the address may contain a typo. Use the options below to navigate to our EV charging solutions.</p>
+        <div class="btn-group" style="justify-content: center;">
+          <a href="./index.html" class="btn btn-primary">Return to Homepage</a>
+          <a href="./ev-charging.html" class="btn btn-secondary">Explore EV Solutions</a>
+          <a href="./contact.html" class="btn btn-secondary">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> SpaceTime Futures Energy Private Limited. All rights reserved.</span>
+        <span>Charge Forward. Power Tomorrow.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

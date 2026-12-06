@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" fill="none" role="img" aria-label="About SPACETIME illustration">
+  <style>
+    .rot { transform-origin: 180px 120px; animation: r 28s linear infinite; }
+    .pul { animation: p 2.8s ease-in-out infinite; }
+    .bolt { animation: b 3.2s ease-in-out infinite; }
+    @keyframes r { to { transform: rotate(360deg); } }
+    @keyframes p { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(0.92); } }
+    @keyframes b { 0%,100% { opacity: 1; } 50% { opacity: .65; } }
+    @media (prefers-reduced-motion: reduce) { .rot, .pul, .bolt { animation: none; } }
+  </style>
+  <rect x="4" y="4" width="352" height="232" rx="20" fill="#FFFFFF" stroke="#E1E9E3" stroke-width="1.5"/>
+  <circle cx="180" cy="120" r="82" fill="#EAF3ED"/>
+  <circle class="rot" cx="180" cy="120" r="64" stroke="#C9D8CD" stroke-width="1.8" stroke-dasharray="6 7"/>
+  <circle cx="180" cy="120" r="46" fill="#FFFFFF" stroke="#17483B" stroke-width="2.5"/>
+  <path class="bolt" d="M185 90 L166 122 h13 l-4 28 L196 116 h-13 z" fill="#17483B"/>
+  <circle cx="236" cy="82" r="14" fill="#17483B"/>
+  <path d="M232 86 c0-6 4-10 10-10 0 6-4 10-10 10z" fill="#47B881"/>
+  <circle cx="122" cy="154" r="7" fill="#4DAEBC" class="pul" style="transform-origin: 122px 154px;"/>
+</svg>

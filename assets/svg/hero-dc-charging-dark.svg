@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" fill="none" role="img" aria-label="DC Fast Charging Solutions illustration">
+  <style>
+    .dcflow { stroke-dasharray: 12 8; animation: d 1.4s linear infinite; }
+    .pul { animation: p 1.9s ease-in-out infinite; }
+    @keyframes d { from { stroke-dashoffset: 40; } to { stroke-dashoffset: 0; } }
+    @keyframes p { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+    @media (prefers-reduced-motion: reduce) { .dcflow, .pul { animation: none; } }
+  </style>
+  <rect x="4" y="4" width="352" height="232" rx="20" fill="#142B45" stroke="#294D77" stroke-width="1.5"/>
+  <circle cx="180" cy="120" r="80" fill="#1B3757"/>
+  <rect x="134" y="48" width="92" height="136" rx="18" fill="#0C1B2D" stroke="#58C7D6" stroke-width="2.4"/>
+  <rect x="150" y="64" width="60" height="54" rx="10" fill="#1B3757" stroke="#58C7D6" stroke-width="1.6"/>
+  <path class="pul" d="M183 71 L169 92 h10 l-3 18 L192 88 h-10 z" fill="#47B881"/>
+  <path d="M154 134 H206" stroke="#245B91" stroke-width="4" stroke-linecap="round"/>
+  <path class="dcflow" d="M154 134 H206" stroke="#58C7D6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M154 146 H172 M180 146 H190 M198 146 H206" stroke="#8FE7BA" stroke-width="3" stroke-linecap="round" class="pul"/>
+  <rect x="122" y="182" width="116" height="12" rx="4" fill="#245B91"/>
+</svg>

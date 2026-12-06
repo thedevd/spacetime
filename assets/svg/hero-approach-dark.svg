@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" fill="none" role="img" aria-label="Our Engineering Approach illustration">
+  <style>
+    .rot { transform-origin: 180px 120px; animation: r 30s linear infinite; }
+    .pul { animation: p 2.6s ease-in-out infinite; }
+    .ring { transform-origin: 212px 136px; animation: rg 2.8s ease-out infinite; }
+    @keyframes r { to { transform: rotate(360deg); } }
+    @keyframes p { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+    @keyframes rg { 0% { transform: scale(1); opacity: 0.55; } 100% { transform: scale(1.38); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .rot, .pul, .ring { animation: none; } }
+  </style>
+  <rect x="4" y="4" width="352" height="232" rx="20" fill="#142B45" stroke="#294D77" stroke-width="1.5"/>
+  <circle cx="180" cy="120" r="80" fill="#1B3757"/>
+  <circle class="rot" cx="180" cy="120" r="78" stroke="#2E5B8C" stroke-width="1.5" stroke-dasharray="10 10"/>
+  <rect x="118" y="64" width="124" height="112" rx="14" fill="#0C1B2D" stroke="#47B881" stroke-width="2.5"/>
+  <path d="M138 92 H222 M138 118 H196 M138 144 H210" stroke="#2E5B8C" stroke-width="3" stroke-linecap="round"/>
+  <circle class="ring" cx="212" cy="136" r="24" stroke="#47B881" stroke-width="2"/>
+  <circle cx="212" cy="136" r="24" fill="#267A5E"/>
+  <path d="M202 136 l7 7 14-14" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="76" r="5" fill="#58C7D6" class="pul"/>
+</svg>

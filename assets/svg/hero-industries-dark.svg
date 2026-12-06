@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" fill="none" role="img" aria-label="Industries and Applications illustration">
+  <style>
+    .rot { transform-origin: 242px 86px; animation: r 24s linear infinite; }
+    .pul { animation: p 2.6s ease-in-out infinite; }
+    @keyframes r { to { transform: rotate(360deg); } }
+    @keyframes p { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+    @media (prefers-reduced-motion: reduce) { .rot, .pul { animation: none; } }
+  </style>
+  <rect x="4" y="4" width="352" height="232" rx="20" fill="#142B45" stroke="#294D77" stroke-width="1.5"/>
+  <circle cx="180" cy="120" r="80" fill="#1B3757"/>
+  <path d="M96 174 H264" stroke="#8FE7BA" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="114" y="84" width="54" height="90" rx="8" fill="#0C1B2D" stroke="#47B881" stroke-width="2.2"/>
+  <path d="M126 102 h10 M146 102 h10 M126 122 h10 M146 122 h10 M126 142 h10 M146 142 h10" stroke="#58C7D6" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M174 126 L206 100 L238 126 V174 H174 Z" fill="#0C1B2D" stroke="#8FE7BA" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="196" y="142" width="20" height="32" rx="3" fill="#1B3757" stroke="#47B881" stroke-width="1.6"/>
+  <circle class="rot" cx="242" cy="86" r="26" stroke="#58C7D6" stroke-width="1.8" stroke-dasharray="6 6"/>
+  <circle cx="242" cy="86" r="20" fill="#267A5E"/>
+  <path class="pul" d="M245 74 L235 88 h7 l-2 11 L251 85 h-7 z" fill="#FFFFFF"/>
+  <circle cx="141" cy="70" r="5" fill="#58C7D6" class="pul"/>
+</svg>

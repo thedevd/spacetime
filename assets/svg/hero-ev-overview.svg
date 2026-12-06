@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" fill="none" role="img" aria-label="EV Charging Solutions illustration">
+  <style>
+    .flow { stroke-dasharray: 8 10; animation: d 1.6s linear infinite; }
+    .pul { animation: p 2.4s ease-in-out infinite; }
+    @keyframes d { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 0; } }
+    @keyframes p { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+    @media (prefers-reduced-motion: reduce) { .flow, .pul { animation: none; } }
+  </style>
+  <rect x="4" y="4" width="352" height="232" rx="20" fill="#FFFFFF" stroke="#E1E9E3" stroke-width="1.5"/>
+  <circle cx="180" cy="120" r="82" fill="#EAF3ED"/>
+  <rect x="128" y="54" width="76" height="126" rx="14" fill="#FFFFFF" stroke="#17483B" stroke-width="2.8"/>
+  <rect x="142" y="70" width="48" height="40" rx="8" fill="#17483B"/>
+  <path d="M168 78 L158 92 h8 l-2 10 L175 88 h-8 z" fill="#47B881" class="pul"/>
+  <rect x="118" y="178" width="96" height="10" rx="4" fill="#17483B"/>
+  <path d="M204 110 h16 a12 12 0 0 1 12 12 v36 a10 10 0 0 0 20 0 V96" stroke="#2B8064" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M204 110 h16 a12 12 0 0 1 12 12 v36 a10 10 0 0 0 20 0 V96" stroke="#47B881" stroke-width="2.2" stroke-linecap="round" class="flow"/>
+  <rect x="242" y="76" width="20" height="22" rx="5" fill="#17483B"/>
+  <path d="M248 70 v6 M256 70 v6" stroke="#2B8064" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="166" cy="144" r="6" fill="#4DAEBC" class="pul"/>
+</svg>

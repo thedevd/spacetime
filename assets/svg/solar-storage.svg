@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" fill="none" role="img" aria-labelledby="sol-title sol-desc">
+  <title id="sol-title">Solar, Wind, and Battery Energy Storage Ecosystem</title>
+  <desc id="sol-desc">Daylight engineering illustration of solar panels, a wind turbine, and a battery energy storage system exchanging energy.</desc>
+  <style>
+    .turb-spin { transform-origin: 0px 0px; animation: turbSpin 7s linear infinite; }
+    .sol-flow { stroke-dasharray: 6 10; animation: solDash 1.4s linear infinite; }
+    .bess-pulse { animation: bessPulse 2.4s ease-in-out infinite; }
+    @keyframes turbSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes solDash { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    @keyframes bessPulse { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .turb-spin, .sol-flow, .bess-pulse { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky-day" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EAF3ED"/>
+      <stop offset="1" stop-color="#F6F8F5"/>
+    </linearGradient>
+    <linearGradient id="g-flow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2B8064"/>
+      <stop offset="1" stop-color="#4DAEBC"/>
+    </linearGradient>
+    <linearGradient id="sun-day" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5B041"/>
+      <stop offset="1" stop-color="#E59A24"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="460" rx="24" fill="url(#sky-day)" stroke="#E1E9E3" stroke-width="1.5"/>
+
+  <!-- Sun -->
+  <circle cx="472" cy="106" r="56" fill="#F5B041" opacity="0.16"/>
+  <circle cx="472" cy="106" r="34" fill="url(#sun-day)"/>
+
+  <!-- Soft sage hills -->
+  <path d="M0 326 C 120 278, 220 298, 320 318 S 520 288, 600 308 V460 H0 Z" fill="#DCECE2"/>
+  <path d="M0 368 C 150 338, 300 358, 420 348 S 560 338, 600 348 V460 H0 Z" fill="#C9E1D3"/>
+
+  <!-- Wind turbine -->
+  <g transform="translate(112 152)">
+    <path d="M-4 0 L4 0 L8 190 L-8 190 Z" fill="#17483B"/>
+    <g class="turb-spin">
+      <path d="M0 0 L-6 -88 L6 -88 Z" fill="#FFFFFF" stroke="#17483B" stroke-width="1.5"/>
+      <path d="M0 0 L-6 -88 L6 -88 Z" fill="#FFFFFF" stroke="#17483B" stroke-width="1.5" transform="rotate(120)"/>
+      <path d="M0 0 L-6 -88 L6 -88 Z" fill="#FFFFFF" stroke="#17483B" stroke-width="1.5" transform="rotate(240)"/>
+    </g>
+    <circle r="8" fill="#47B881" stroke="#17483B" stroke-width="2"/>
+  </g>
+
+  <!-- Solar panels -->
+  <g transform="translate(198 272)">
+    <g transform="skewX(-18)">
+      <rect x="40" y="0" width="90" height="50" rx="3" fill="#17483B" stroke="#2B8064" stroke-width="2"/>
+      <rect x="140" y="0" width="90" height="50" rx="3" fill="#17483B" stroke="#2B8064" stroke-width="2"/>
+      <path d="M70 0 V50 M100 0 V50 M40 25 H130 M170 0 V50 M200 0 V50 M140 25 H230" stroke="#4DAEBC" stroke-opacity="0.65" stroke-width="1.5"/>
+    </g>
+    <path d="M60 50 V82 M190 50 V82" stroke="#2B8064" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Battery Energy Storage System (BESS) -->
+  <g transform="translate(420 228)">
+    <rect width="124" height="134" rx="14" fill="#FFFFFF" stroke="#17483B" stroke-width="2.2"/>
+    <rect x="16" y="20" width="92" height="18" rx="5" fill="#17483B"/>
+    <rect x="16" y="46" width="92" height="18" rx="5" fill="#2B8064"/>
+    <rect x="16" y="72" width="92" height="18" rx="5" fill="#47B881" class="bess-pulse"/>
+    <rect x="16" y="98" width="92" height="18" rx="5" fill="#EAF3ED" stroke="#C8DDD0"/>
+    <text x="62" y="156" fill="#17483B" font-family="Manrope, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="1.6">BESS STORAGE</text>
+  </g>
+
+  <!-- Energy flows -->
+  <g stroke="url(#g-flow)" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M120 162 C 200 142, 330 180, 420 258" class="sol-flow"/>
+    <path d="M332 300 C 370 300, 390 290, 420 290" class="sol-flow"/>
+    <path d="M456 142 C 442 176, 450 202, 460 226" class="sol-flow"/>
+  </g>
+</svg>

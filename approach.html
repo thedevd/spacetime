@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Engineering Approach | EV Site Design &amp; Delivery — SPACETIME</title>
+  <meta name="description" content="How SPACETIME designs EV charging infrastructure around electrical capacity, usage patterns, site constraints, and scalability — from understanding to evolution." />
+  <link rel="canonical" href="https://spacetime.co.in/approach.html" />
+  <meta name="theme-color" content="#17483B" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Our Engineering Approach — SPACETIME" />
+  <meta property="og:description" content="Explore SPACETIME's five-stage engineering approach: Understand, Assess and Design, Integrate, Support, and Evolve." />
+  <meta property="og:url" content="https://spacetime.co.in/approach.html" />
+  <link rel="icon" href="./assets/svg/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem("spacetime-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="SPACETIME home">
+        <img src="./assets/svg/logo.svg" data-dark-src="./assets/svg/logo-dark.svg" alt="" class="brand-logo" width="36" height="36" />
+        <span class="brand-wordmark">
+          <span class="brand-name">SPACE<span>TIME</span></span>
+          <span class="brand-sub">Energy Futures</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="./index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="./about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="./approach.html" class="nav-link is-active" aria-current="page">Our Approach</a></li>
+          <li class="nav-item nav-item--dropdown">
+            <button type="button" class="nav-dropdown-btn" aria-expanded="false" aria-controls="evDropdown">
+              EV Solutions
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="nav-dropdown" id="evDropdown">
+              <a href="./ev-charging.html" class="dropdown-link">
+                <strong>EV Charging Overview</strong>
+                <span>Compare AC, DC &amp; turnkey pathways</span>
+              </a>
+              <a href="./ac-charging.html" class="dropdown-link">
+                <strong>AC Charging</strong>
+                <span>Homes, societies &amp; workplaces</span>
+              </a>
+              <a href="./dc-charging.html" class="dropdown-link">
+                <strong>DC Fast Charging</strong>
+                <span>Public hubs, highways &amp; fleets</span>
+              </a>
+              <a href="./turnkey-solutions.html" class="dropdown-link">
+                <strong>End-to-End Solutions</strong>
+                <span>Assessment, design, installation &amp; support</span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="./future-energy.html" class="nav-link">Beyond EV Charging</a></li>
+          <li class="nav-item"><a href="./industries.html" class="nav-link">Industries</a></li>
+          <li class="nav-item"><a href="./contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="./contact.html" class="btn btn-primary btn-sm header-cta">Discuss Your Project</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.9"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+          <span id="themeToggleLabel">Dark</span>
+        </button>
+
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <ul class="mobile-nav-list">
+      <li><a href="./index.html" class="mobile-link">Home</a></li>
+      <li><a href="./about.html" class="mobile-link">About Us</a></li>
+      <li><a href="./approach.html" class="mobile-link is-active" aria-current="page">Our Approach</a></li>
+      <li>
+        <button type="button" class="mobile-sub-toggle" aria-expanded="false" aria-controls="mobileEvSub">
+          EV Solutions
+          <svg class="nav-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ul class="mobile-sublist" id="mobileEvSub">
+          <li><a href="./ev-charging.html">EV Charging Overview</a></li>
+          <li><a href="./ac-charging.html">AC Charging</a></li>
+          <li><a href="./dc-charging.html">DC Fast Charging</a></li>
+          <li><a href="./turnkey-solutions.html">End-to-End Solutions</a></li>
+        </ul>
+      </li>
+      <li><a href="./future-energy.html" class="mobile-link">Beyond EV Charging</a></li>
+      <li><a href="./industries.html" class="mobile-link">Industries</a></li>
+      <li><a href="./contact.html" class="mobile-link">Contact Us</a></li>
+    </ul>
+    <div class="mobile-cta-wrap">
+      <a href="./contact.html" class="btn btn-primary">Discuss Your Project</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-grid">
+          <div class="page-hero-copy">
+        <ol class="breadcrumb" aria-label="Breadcrumb">
+          <li><a href="./index.html">Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">Our Approach</li>
+        </ol>
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Engineering Methodology</p>
+        <h1>Every Charging Site Has Different Requirements. Our Engineering Approach Starts There.</h1>
+        <p class="lead">Successful EV charging infrastructure is designed around real site physics and user behaviour — electrical capacity, dwell time, physical layout, safety protection, and how demand will expand over the coming years.</p>
+          </div>
+          <div class="page-hero-media">
+            <img src="./assets/svg/hero-approach.svg" data-dark-src="./assets/svg/hero-approach-dark.svg" alt="Technical blueprint illustration showing site electrical diagnostics, AC/DC architecture planning, and five-stage methodology" width="360" height="240" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 5-STAGE SVG PROCESS -->
+    <section class="section section--white">
+      <div class="container" data-approach>
+        <div class="section-header reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Five-Stage Cycle</p>
+          <h2>Understand. Assess &amp; Design. Integrate. Support. Evolve.</h2>
+          <p>Explore each stage of our methodology to see how site requirements shape the final charging installation.</p>
+        </div>
+
+        <div class="approach-interactive reveal">
+          <div class="stage-panel">
+            <div>
+              <div class="stage-tabs" role="tablist" aria-label="Five-stage engineering process">
+                <button type="button" class="stage-tab is-active" role="tab" aria-selected="true"
+                  data-stage="understand"
+                  data-title="1. Understand"
+                  data-body="We begin by clarifying who will use the charging bays, what types of electric vehicles are expected, how long vehicles stay parked, and what operational goals the site owner holds."
+                  data-focus="Key inputs: Vehicle segments, daily session expectations, dwell time, and target budget.">
+                  1. Understand
+                </button>
+                <button type="button" class="stage-tab" role="tab" aria-selected="false"
+                  data-stage="design"
+                  data-title="2. Assess and Design"
+                  data-body="We inspect available electrical capacity, panel distribution, cable distances, earthing, and physical bay constraints — then design the right mix of AC and DC charging infrastructure."
+                  data-focus="Key inputs: Sanctioned load, transformer headroom, switchgear protection, and bay geometry.">
+                  2. Assess &amp; Design
+                </button>
+                <button type="button" class="stage-tab" role="tab" aria-selected="false"
+                  data-stage="integrate"
+                  data-title="3. Integrate"
+                  data-body="Hardware, electrical protection, metering, civil foundations, and supported software connectivity are integrated cleanly so every element works reliably as one site system."
+                  data-focus="Key inputs: Electrical installation, charger commissioning, safety verification, and access setup.">
+                  3. Integrate
+                </button>
+                <button type="button" class="stage-tab" role="tab" aria-selected="false"
+                  data-stage="support"
+                  data-title="4. Support"
+                  data-body="Following commissioning, SPACETIME provides agreed technical assistance, troubleshooting coordination, and preventive maintenance according to the service arrangement."
+                  data-focus="Key inputs: Operational documentation, technical support channels, and scheduled checks.">
+                  4. Support
+                </button>
+                <button type="button" class="stage-tab" role="tab" aria-selected="false"
+                  data-stage="evolve"
+                  data-title="5. Evolve"
+                  data-body="Because EV adoption grows steadily, we design initial conduit runs and distribution architecture so sites can scale chargers or explore solar and storage later without costly rework."
+                  data-focus="Key inputs: Phased charger expansion, load balancing, and future clean energy readiness.">
+                  5. Evolve
+                </button>
+              </div>
+
+              <h3 id="approachStageTitle" style="font-size: 1.5rem; margin-bottom: 0.75rem;">1. Understand</h3>
+              <p id="approachStageBody" style="color: var(--text-muted); margin-bottom: 1.1rem;">We begin by clarifying who will use the charging bays, what types of electric vehicles are expected, how long vehicles stay parked, and what operational goals the site owner holds.</p>
+              <div class="note-box">
+                <span id="approachStageFocus">Key inputs: Vehicle segments, daily session expectations, dwell time, and target budget.</span>
+              </div>
+            </div>
+
+            <div class="diagram-frame">
+              <svg viewBox="0 0 540 240" fill="none" role="img" aria-label="Five-stage interactive engineering process diagram">
+                <path class="approach-svg-track" d="M56 76 H484" stroke="#C9D8CD" stroke-width="3" stroke-dasharray="6 6"/>
+                <path class="approach-svg-loop" d="M484 76 C508 76, 508 168, 484 168 H56 C32 168, 32 76, 56 76" stroke="#4DAEBC" stroke-width="2" stroke-dasharray="5 7"/>
+
+                <g class="approach-svg-node" data-svg-stage="understand" data-active="true" transform="translate(16 44)">
+                  <rect width="92" height="64" rx="12" fill="#EAF3ED" stroke="#2B8064" stroke-width="1.8"/>
+                  <text x="46" y="29" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" font-weight="800" fill="#17483B">01</text>
+                  <text x="46" y="47" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#17483B">Understand</text>
+                </g>
+
+                <g class="approach-svg-node" data-svg-stage="design" data-active="false" transform="translate(120 44)">
+                  <rect width="92" height="64" rx="12" fill="#EAF3ED" stroke="#2B8064" stroke-width="1.8"/>
+                  <text x="46" y="29" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" font-weight="800" fill="#17483B">02</text>
+                  <text x="46" y="47" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#17483B">Assess/Design</text>
+                </g>
+
+                <g class="approach-svg-node" data-svg-stage="integrate" data-active="false" transform="translate(224 44)">
+                  <rect width="92" height="64" rx="12" fill="#EAF3ED" stroke="#2B8064" stroke-width="1.8"/>
+                  <text x="46" y="29" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" font-weight="800" fill="#17483B">03</text>
+                  <text x="46" y="47" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#17483B">Integrate</text>
+                </g>
+
+                <g class="approach-svg-node" data-svg-stage="support" data-active="false" transform="translate(328 44)">
+                  <rect width="92" height="64" rx="12" fill="#EAF3ED" stroke="#2B8064" stroke-width="1.8"/>
+                  <text x="46" y="29" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" font-weight="800" fill="#17483B">04</text>
+                  <text x="46" y="47" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#17483B">Support</text>
+                </g>
+
+                <g class="approach-svg-node" data-svg-stage="evolve" data-active="false" transform="translate(432 44)">
+                  <rect width="92" height="64" rx="12" fill="#EAF3ED" stroke="#2B8064" stroke-width="1.8"/>
+                  <text x="46" y="29" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" font-weight="800" fill="#17483B">05</text>
+                  <text x="46" y="47" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#17483B">Evolve</text>
+                </g>
+
+                <text class="approach-svg-caption" x="270" y="196" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#68766F">Continuous feedback loop for phased bay expansion &amp; energy integration</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESIGN DRIVERS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Five Site Design Drivers</p>
+          <h2>What Shapes Every Infrastructure Plan</h2>
+        </div>
+
+        <div class="grid-3">
+          <div class="card reveal">
+            <h3>Electrical Capacity</h3>
+            <p>Existing transformer headroom, peak building demand, and supply phase determine what can be deployed immediately versus with load management.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Customer Usage Patterns</h3>
+            <p>Long-stay employee or resident parking points toward AC bays, while short-stay visitors or commercial hubs point toward DC fast charging.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Physical Site Constraints</h3>
+            <p>Basement clearances, column spacing, trenching feasibility, and exposure to rain or heat dictate mounting, protection, and cable routes.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Charging &amp; Access Requirements</h3>
+            <p>Deciding early between open access, RFID staff cards, or networked metering prevents operational friction after handover.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Future Scalability</h3>
+            <p>Provisioning feeder capacity and empty conduits during Phase 1 lets a property add chargers cleanly when EV penetration rises.</p>
+          </div>
+          <div class="card card--soft reveal">
+            <h3>System Safety</h3>
+            <p>Every layout prioritizes upstream switchgear coordination, dedicated RCCB/surge protection, and proper earthing from day one.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ILLUSTRATIVE CONCEPTUAL EXAMPLE -->
+    <section class="section section--soft" id="illustrative-example">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Illustrative Example (Conceptual)</p>
+          <h2>Designing Charging for a Mixed Commercial Property</h2>
+          <p>The scenario below is an <strong>illustrative conceptual example</strong> showing how site engineering balances mixed user dwell times and electrical constraints — not a record of a specific deployed client site.</p>
+        </div>
+
+        <div class="grid-2 reveal">
+          <div class="card">
+            <span class="card-num">SCENARIO INPUTS (ILLUSTRATIVE)</span>
+            <h3>Site Profile &amp; Constraints</h3>
+            <ul class="check-list" style="margin-top: 0.9rem;">
+              <li><strong>Property type:</strong> Multi-tenant office building with ground-level visitor retail parking and basement employee bays.</li>
+              <li><strong>Usage mix:</strong> Office staff park 7–8 hours daily; retail visitors stop 45–90 minutes.</li>
+              <li><strong>Electrical constraint:</strong> Moderate spare daytime panel capacity during peak office air-conditioning hours.</li>
+            </ul>
+          </div>
+
+          <div class="card card--soft">
+            <span class="card-num">ENGINEERING DESIGN RESPONSE (ILLUSTRATIVE)</span>
+            <h3>Tailored Infrastructure Layout</h3>
+            <ul class="check-list" style="margin-top: 0.9rem;">
+              <li><strong>Basement employee zone:</strong> Multiple wall-mounted AC bays wired with spare conduit capacity for future bay additions.</li>
+              <li><strong>Ground visitor zone:</strong> Dedicated accessible bays positioned near entrance lanes for faster daytime top-ups.</li>
+              <li><strong>Distribution strategy:</strong> Dedicated sub-distribution board with clear protection, metering, and phased expansion readiness.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2>Have a Site You Want Assessed?</h2>
+            <p>Tell us about your parking setup and goals — we will walk through the practical options for your site.</p>
+          </div>
+          <a href="./contact.html" class="btn btn-light">Discuss Your Project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="./index.html" class="brand" aria-label="SPACETIME home">
+            <img src="./assets/svg/logo.svg" data-dark-src="./assets/svg/logo-dark.svg" alt="" class="brand-logo" width="34" height="34" />
+            <span class="brand-wordmark">
+              <span class="brand-name">SPACE<span>TIME</span></span>
+              <span class="brand-sub">Energy Futures</span>
+            </span>
+          </a>
+          <p class="footer-desc">Engineering-led AC charging, DC fast charging, and end-to-end EV charging infrastructure solutions for homes, businesses, fleets, and public destinations in India.</p>
+          <p class="footer-tagline">Charge Forward. Power Tomorrow.</p>
+        </div>
+        <div class="footer-col">
+          <h4>EV Solutions</h4>
+          <ul class="footer-links">
+            <li><a href="./ev-charging.html">EV Charging Overview</a></li>
+            <li><a href="./ac-charging.html">AC Charging Solutions</a></li>
+            <li><a href="./dc-charging.html">DC Fast Charging</a></li>
+            <li><a href="./turnkey-solutions.html">End-to-End Solutions</a></li>
+            <li><a href="./industries.html">Industries &amp; Applications</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./approach.html">Our Approach</a></li>
+            <li><a href="./future-energy.html">Beyond EV Charging</a></li>
+            <li><a href="./contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><a href="tel:+919425405494">+91 94254 05494</a></li>
+            <li><a href="mailto:spacetime.aitech@gmail.com">spacetime.aitech@gmail.com</a></li>
+            <li>D-44, Fortune Soumya Heritage, Hoshangabad Road, Misrod, Bhopal, MP, India 462047</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> SpaceTime Futures Energy Private Limited. All rights reserved.</span>
+        <span>Your Partner for Complete EV Charging Infrastructure.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

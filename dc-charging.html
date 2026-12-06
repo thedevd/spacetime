@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DC Fast Charging Solutions | Public, Highway &amp; Fleet — SPACETIME</title>
+  <meta name="description" content="DC fast charging infrastructure solutions for public charging hubs, highways, commercial destinations, and fleet depots across India by SPACETIME." />
+  <link rel="canonical" href="https://spacetime.co.in/dc-charging.html" />
+  <meta name="theme-color" content="#17483B" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Powering Faster Electric Mobility with DC Charging — SPACETIME" />
+  <meta property="og:description" content="Explore how DC fast charging works, electrical infrastructure requirements, and site planning considerations for commercial and public EV hubs." />
+  <meta property="og:url" content="https://spacetime.co.in/dc-charging.html" />
+  <link rel="icon" href="./assets/svg/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>try{if(localStorage.getItem("spacetime-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="SPACETIME home">
+        <img src="./assets/svg/logo.svg" data-dark-src="./assets/svg/logo-dark.svg" alt="" class="brand-logo" width="36" height="36" />
+        <span class="brand-wordmark">
+          <span class="brand-name">SPACE<span>TIME</span></span>
+          <span class="brand-sub">Energy Futures</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="./index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="./about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="./approach.html" class="nav-link">Our Approach</a></li>
+          <li class="nav-item nav-item--dropdown">
+            <button type="button" class="nav-dropdown-btn is-active" aria-expanded="false" aria-controls="evDropdown">
+              EV Solutions
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="nav-dropdown" id="evDropdown">
+              <a href="./ev-charging.html" class="dropdown-link">
+                <strong>EV Charging Overview</strong>
+                <span>Compare AC, DC &amp; turnkey pathways</span>
+              </a>
+              <a href="./ac-charging.html" class="dropdown-link">
+                <strong>AC Charging</strong>
+                <span>Homes, societies &amp; workplaces</span>
+              </a>
+              <a href="./dc-charging.html" class="dropdown-link is-active" aria-current="page">
+                <strong>DC Fast Charging</strong>
+                <span>Public hubs, highways &amp; fleets</span>
+              </a>
+              <a href="./turnkey-solutions.html" class="dropdown-link">
+                <strong>End-to-End Solutions</strong>
+                <span>Assessment, design, installation &amp; support</span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="./future-energy.html" class="nav-link">Beyond EV Charging</a></li>
+          <li class="nav-item"><a href="./industries.html" class="nav-link">Industries</a></li>
+          <li class="nav-item"><a href="./contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="./contact.html" class="btn btn-primary btn-sm header-cta">Discuss Your Project</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.9"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+          <span id="themeToggleLabel">Dark</span>
+        </button>
+
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <ul class="mobile-nav-list">
+      <li><a href="./index.html" class="mobile-link">Home</a></li>
+      <li><a href="./about.html" class="mobile-link">About Us</a></li>
+      <li><a href="./approach.html" class="mobile-link">Our Approach</a></li>
+      <li>
+        <button type="button" class="mobile-sub-toggle" aria-expanded="true" aria-controls="mobileEvSub">
+          EV Solutions
+          <svg class="nav-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ul class="mobile-sublist is-open" id="mobileEvSub">
+          <li><a href="./ev-charging.html">EV Charging Overview</a></li>
+          <li><a href="./ac-charging.html">AC Charging</a></li>
+          <li><a href="./dc-charging.html" class="is-active" aria-current="page">DC Fast Charging</a></li>
+          <li><a href="./turnkey-solutions.html">End-to-End Solutions</a></li>
+        </ul>
+      </li>
+      <li><a href="./future-energy.html" class="mobile-link">Beyond EV Charging</a></li>
+      <li><a href="./industries.html" class="mobile-link">Industries</a></li>
+      <li><a href="./contact.html" class="mobile-link">Contact Us</a></li>
+    </ul>
+    <div class="mobile-cta-wrap">
+      <a href="./contact.html" class="btn btn-primary">Discuss Your Project</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-grid">
+          <div class="page-hero-copy">
+        <ol class="breadcrumb" aria-label="Breadcrumb">
+          <li><a href="./index.html">Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li><a href="./ev-charging.html">EV Solutions</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">DC Fast Charging</li>
+        </ol>
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> DC Fast Charging</p>
+        <h1>Powering Faster Electric Mobility with DC Charging.</h1>
+        <p class="lead">Where vehicle turnaround time matters — along highways, at public charging hubs, at busy retail destinations, and inside fleet depots — DC fast charging delivers direct current energy straight to the vehicle battery.</p>
+        <div class="btn-group page-hero-actions">
+          <a href="./contact.html" class="btn btn-primary">Plan Your DC Charging Infrastructure</a>
+          <a href="./turnkey-solutions.html" class="btn btn-secondary">See Turnkey Deployment</a>
+        </div>
+          </div>
+          <div class="page-hero-media">
+            <img src="./assets/svg/hero-dc-charging.svg" data-dark-src="./assets/svg/hero-dc-charging-dark.svg" alt="Illustration of a DC fast-charging pedestal delivering direct current to an electric SUV" width="360" height="240" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW DC CHARGING WORKS -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Power Conversion Architecture</p>
+          <h2>What Is DC Fast Charging &amp; How It Works</h2>
+          <p>Unlike AC charging — where the vehicle's onboard charger performs the AC-to-DC conversion — a DC fast charger houses high-power rectification and power conversion electronics inside the charging station itself. Direct current (DC) is then delivered directly to the EV battery pack under active communication with the vehicle's Battery Management System (BMS).</p>
+        </div>
+
+        <div class="diagram-frame reveal">
+          <img src="./assets/svg/dc-charging-flow.svg" data-dark-src="./assets/svg/dc-charging-flow-dark.svg" alt="Technical diagram showing electrical grid supply feeding an external AC to DC power conversion system and DC fast charger connected directly to the EV battery pack" width="820" height="260" />
+        </div>
+      </div>
+    </section>
+
+    <!-- WHERE DC FAST CHARGING EXCELS -->
+    <section class="section">
+      <div class="container split-grid">
+        <div class="reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Primary Environments</p>
+          <h2>High-Utilisation Locations &amp; Commercial Applications</h2>
+          <p>DC fast charging infrastructure is engineered for locations where drivers or fleet operators need rapid energy replenishment within short parking intervals.</p>
+          <div class="grid-2" style="margin-top: 1.5rem;">
+            <div class="card">
+              <h3>Public Charging Stations</h3>
+              <p>Urban hubs serving multi-brand passenger EVs and commercial ride-hailing vehicles.</p>
+            </div>
+            <div class="card">
+              <h3>Highway &amp; Destination Sites</h3>
+              <p>Intercity travel corridors, wayside amenities, and highway hospitality stops.</p>
+            </div>
+            <div class="card">
+              <h3>Commercial &amp; Retail</h3>
+              <p>Shopping centres and commercial complexes with 30–90 minute visitor dwell times.</p>
+            </div>
+            <div class="card">
+              <h3>Fleet &amp; Logistics Depots</h3>
+              <p>Scheduled rapid top-ups between shifts for electric delivery and transport fleets.</p>
+            </div>
+          </div>
+        </div>
+        <div class="media-frame reveal">
+          <img src="./assets/images/dc-public-hub.jpg" alt="Modern DC fast-charging hub with dual pedestals under a solar-integrated canopy" width="1200" height="669" loading="lazy" />
+          <p class="media-caption">Illustrative DC fast-charging station layout with canopy shelter and dedicated charging bays.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFRASTRUCTURE, SITE PLANNING & COMMISSIONING -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Engineering Considerations</p>
+          <h2>Electrical, Site &amp; Commissioning Requirements</h2>
+          <p>DC fast charging places substantially higher demands on electrical supply and civil site readiness than AC charging.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card--interactive card--numbered reveal">
+            <span class="card-num">01 · ELECTRICAL</span>
+            <h3>Power Supply &amp; Switchgear</h3>
+            <p>Requires assessment of transformer headroom, HT/LT supply availability, dedicated feeder cables, fault protection, and earthing systems.</p>
+          </article>
+          <article class="card card--interactive card--numbered reveal">
+            <span class="card-num">02 · SITE PLANNING</span>
+            <h3>Layout, Civil &amp; Access</h3>
+            <p>Involves concrete plinths, wheel stops, bollards, cable reach across varied vehicle port locations, weather protection, and safe traffic flow.</p>
+          </article>
+          <article class="card card--interactive card--numbered reveal">
+            <span class="card-num">03 · COMMISSIONING</span>
+            <h3>Testing &amp; Integration</h3>
+            <p>Covers insulation checks, protective relay verification, BMS handshake validation, network connectivity setup, and operational handover.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AC VS DC + FACTORS INFLUENCING CHARGING PERFORMANCE -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Real-World Performance</p>
+          <h2>What Influences DC Charging Performance?</h2>
+          <p>Actual charging speed during any session is governed jointly by site infrastructure, charger capability, and the connected vehicle — never by charger rating alone.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card reveal">
+            <h3>Charger Capacity</h3>
+            <p>The maximum output capability of the selected DC charger and whether power is shared across multiple active connectors.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Vehicle Charging Capability</h3>
+            <p>The maximum DC intake rate supported by the vehicle's architecture and onboard Battery Management System.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Battery Characteristics</h3>
+            <p>Current state of charge (charging typically tapers as a battery approaches higher fill levels) and battery pack temperature.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Electrical Supply</h3>
+            <p>Site power availability, voltage stability, and any dynamic load-management limits active at the facility.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Ambient Conditions</h3>
+            <p>Local ambient temperatures and thermal management conditions affecting both the charger power modules and the vehicle battery.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Site Configuration</h3>
+            <p>Single-vehicle versus simultaneous dual-vehicle charging allocation and auxiliary power loads on the same feeder.</p>
+          </div>
+        </div>
+
+        <div class="note-box reveal" style="margin-top: 2rem;">
+          <strong>Comparing AC and DC?</strong> Visit our <a href="./ev-charging.html#comparison" style="text-decoration: underline; color: var(--brand);">EV Charging Overview comparison table</a> to evaluate where AC, DC, or a combined approach fits your site best.
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2>Planning a DC Fast Charging Site?</h2>
+            <p>Share your location, target vehicle segments, and power availability so our team can help scope the right DC infrastructure.</p>
+          </div>
+          <a href="./contact.html" class="btn btn-light">Plan Your DC Charging Infrastructure</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="./index.html" class="brand" aria-label="SPACETIME home">
+            <img src="./assets/svg/logo.svg" data-dark-src="./assets/svg/logo-dark.svg" alt="" class="brand-logo" width="34" height="34" />
+            <span class="brand-wordmark">
+              <span class="brand-name">SPACE<span>TIME</span></span>
+              <span class="brand-sub">Energy Futures</span>
+            </span>
+          </a>
+          <p class="footer-desc">Engineering-led AC charging, DC fast charging, and end-to-end EV charging infrastructure solutions for homes, businesses, fleets, and public destinations in India.</p>
+          <p class="footer-tagline">Charge Forward. Power Tomorrow.</p>
+        </div>
+        <div class="footer-col">
+          <h4>EV Solutions</h4>
+          <ul class="footer-links">
+            <li><a href="./ev-charging.html">EV Charging Overview</a></li>
+            <li><a href="./ac-charging.html">AC Charging Solutions</a></li>
+            <li><a href="./dc-charging.html">DC Fast Charging</a></li>
+            <li><a href="./turnkey-solutions.html">End-to-End Solutions</a></li>
+            <li><a href="./industries.html">Industries &amp; Applications</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./approach.html">Our Approach</a></li>
+            <li><a href="./future-energy.html">Beyond EV Charging</a></li>
+            <li><a href="./contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><a href="tel:+919425405494">+91 94254 05494</a></li>
+            <li><a href="mailto:spacetime.aitech@gmail.com">spacetime.aitech@gmail.com</a></li>
+            <li>D-44, Fortune Soumya Heritage, Hoshangabad Road, Misrod, Bhopal, MP, India 462047</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> SpaceTime Futures Energy Private Limited. All rights reserved.</span>
+        <span>Your Partner for Complete EV Charging Infrastructure.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" fill="none" role="img" aria-label="AC Charging Solutions illustration">
+  <style>
+    .wave { stroke-dasharray: 28 8; animation: w 2.2s linear infinite; }
+    .rot { transform-origin: 180px 156px; animation: r 18s linear infinite; }
+    .pul { animation: p 2.4s ease-in-out infinite; }
+    @keyframes w { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 0; } }
+    @keyframes r { to { transform: rotate(360deg); } }
+    @keyframes p { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+    @media (prefers-reduced-motion: reduce) { .wave, .rot, .pul { animation: none; } }
+  </style>
+  <rect x="4" y="4" width="352" height="232" rx="20" fill="#FFFFFF" stroke="#E1E9E3" stroke-width="1.5"/>
+  <circle cx="180" cy="120" r="80" fill="#EAF3ED"/>
+  <rect x="132" y="54" width="96" height="132" rx="20" fill="#FFFFFF" stroke="#17483B" stroke-width="2.8"/>
+  <rect x="150" y="72" width="60" height="42" rx="10" fill="#EAF3ED" stroke="#2B8064" stroke-width="1.6"/>
+  <path d="M162 93 c5-11 11-11 18 0 c7 11 13 11 18 0" stroke="#C9D8CD" stroke-width="2.8" stroke-linecap="round"/>
+  <path class="wave" d="M162 93 c5-11 11-11 18 0 c7 11 13 11 18 0" stroke="#17483B" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="164" y="126" width="32" height="6" rx="3" fill="#47B881" class="pul"/>
+  <circle class="rot" cx="180" cy="156" r="19" stroke="#47B881" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <circle cx="180" cy="156" r="14" fill="#F6F8F5" stroke="#17483B" stroke-width="2.2"/>
+  <circle cx="180" cy="156" r="5" fill="#2B8064"/>
+</svg>
